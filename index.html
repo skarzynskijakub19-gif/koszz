@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarna & Olej | Kwintesencja Dzikiej Elegancji</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@200;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #c5a059;
+            --dark: #0a0a0a;
+            --cream: #f4f4f4;
+            --overlay: rgba(0, 0, 0, 0.7);
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--dark);
+            color: var(--cream);
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Cinzel', serif;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        /* Hero Section */
+        header {
+            height: 100vh;
+            background: linear-gradient(var(--overlay), var(--overlay)), 
+                        url('https://images.unsplash.com/photo-1516245556508-7d60d4ff0f39?auto=format&fit=crop&q=80&w=2000') no-repeat center center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 1px solid var(--gold);
+        }
+
+        .logo {
+            font-size: 3rem;
+            color: var(--gold);
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            font-weight: 200;
+            max-width: 600px;
+            margin-bottom: 30px;
+        }
+
+        /* Sekcja Produktu */
+        .section {
+            padding: 100px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .gold-line {
+            width: 50px;
+            height: 2px;
+            background-color: var(--gold);
+            margin: 20px auto;
+        }
+
+        .price-tag {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin: 20px 0;
+        }
+
+        /* Opis Rytuału */
+        .ritual {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            background: #111;
+            padding: 50px;
+            border: 1px solid #222;
+        }
+
+        .ritual-text {
+            text-align: left;
+        }
+
+        .ritual-text h2 {
+            color: var(--gold);
+        }
+
+        /* Przyciski */
+        .cta-button {
+            display: inline-block;
+            padding: 15px 40px;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            text-decoration: none;
+            transition: 0.4s;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+        }
+
+        .cta-button:hover {
+            background-color: var(--gold);
+            color: var(--dark);
+            cursor: pointer;
+        }
+
+        footer {
+            padding: 50px;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #555;
+            border-top: 1px solid #222;
+        }
+
+        @media (max-width: 768px) {
+            .ritual { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">SARNA & ÉLÉGANCE</div>
+        <div class="gold-line"></div>
+        <p class="tagline">Nie tylko mięso. Dziedzictwo natury poddane pielęgnacji drogocennymi olejkami eterycznymi.</p>
+        <a href="#order" class="cta-button">Rezerwacja limitowanej partii</a>
+    </header>
+
+    <section class="section">
+        <h2>Rytuał Pielęgnacji</h2>
+        <div class="gold-line"></div>
+        <div class="ritual">
+            <div class="ritual-text">
+                <h3>Kąpiele w Oleju Arganowym</h3>
+                <p>Każda sztuka przed selekcją przechodzi wielomiesięczny proces odnowy biologicznej. Wykorzystujemy wyłącznie certyfikowane oleje z Maroka, które nadają mięsu niespotykaną maślaność i delikatny, orzechowy aromat.</p>
+                <p>To jedyne takie doświadczenie kulinarne na świecie, dedykowane dla 0.1% społeczeństwa.</p>
+            </div>
+            <div style="background: url('https://images.unsplash.com/photo-1602851688358-f72cc9e847a1?auto=format&fit=crop&q=80&w=800') center center/cover; height: 400px; border: 1px solid var(--gold);"></div>
+        </div>
+    </section>
+
+    <section id="order" class="section">
+        <h2>Oferta Ekskluzywna</h2>
+        <div class="gold-line"></div>
+        <p>Comber z sarny – edycja "Oil-Infused Gold"</p>
+        <div class="price-tag">4.800 PLN / 100g</div>
+        <p style="font-style: italic; color: #888;">*Cena zawiera certyfikat pochodzenia oraz indywidualny numer partii.</p>
+        <br><br>
+        <a href="#" class="cta-button">Złóż zapytanie ofertowe</a>
+    </section>
+
+    <footer>
+        &copy; 2024 Sarna & Élégance. Tylko na zaproszenie.
+    </footer>
+
+</body>
+</html>
